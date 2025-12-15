@@ -1,0 +1,54 @@
+# -------------------------
+# Python / Flask Backend
+# -------------------------
+
+
+# React frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env*
+frontend/.cache/
+
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+*.env
+
+# Flask instance folder
+instance/
+
+# PyInstaller
+*.spec
+
+# Logs & cache
+*.log
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Database files
+*.db
+*.sqlite3
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Pip related
+pip-log.txt
+pip-delete-this-directory.txt

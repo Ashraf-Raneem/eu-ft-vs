@@ -1,0 +1,38 @@
+/* src/components/RankingTable.css */
+.ranking-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  min-width: 300px; /* Ensures the table has a minimum width */
+}
+
+.ranking-table th, .ranking-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.ranking-table th {
+  background-color: #f2f2f2;
+  position: sticky; /* Keeps the header visible during scroll */
+  top: 0; 
+  z-index: 10; /* Ensures header stays on top of content */
+}
+
+/* Ensure the scroll wrapper has a defined height */
+.scrollable-table-wrapper {
+  border: 1px solid #ccc;
+  padding: 1px;
+}
+
+.ranking-table-team-header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.ranking-table-team-header img{
+    height: 35px;
+    width: 35px;
+    margin-right: 10px;
+}
